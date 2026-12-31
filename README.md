@@ -72,7 +72,7 @@ End users and scholarly reviewers can access the complete exegesis immediately u
 ### 1. Live Web Platform for Reviewers & Readers (Zero Setup)
 👉 **Live URL**: [**https://tafsir-roman-urdu.vercel.app/**](https://tafsir-roman-urdu.vercel.app/) *(Mirror: [mzaid007.github.io/tafsir-roman-urdu](https://mzaid007.github.io/tafsir-roman-urdu/))*
 
-*(To run locally: open [`index.html`](file:///f:/Tafsir-Roman-Urdu/index.html) in your browser or run `python -m http.server 8000`)*
+*(To run locally: open [`index.html`](index.html) in your browser or run `python -m http.server 8000`)*
 
 - **◫ Multi-Language Comparison Views**:
   - **Roman Urdu + Urdu** (Side-by-Side): Compare transliteration against Maulana Junagarhi's Urdu text.
